@@ -10,7 +10,7 @@
 # fuse3 | fuse. Upstream's man pages are duplicated under man1/man1/; only
 # the man1/ copies are kept.
 #
-# Produces: rage_<ver>-<build>~griffo_<arch>.deb
+# Produces: rage_<ver>-<build>~gaofn_<arch>.deb
 #
 # Usage: ./build_debian.sh <rage_version> <build_version> [amd64|arm64|armhf|all]
 set -euo pipefail
@@ -65,8 +65,8 @@ build_architecture() {
     # Upstream's duplicate man pages and its own doc dir (ours replaces it)
     rm -rf "$dir/usr/share/man/man1/man1" "$dir/usr/share/doc"
 
-    # One package for every suite; ~griffo keeps it below a distro's own build.
-    FULL_VERSION="${rage_VERSION}-${BUILD_VERSION}~griffo_${build_arch}"
+    # One package for every suite; ~gaofn keeps it below a distro's own build.
+    FULL_VERSION="${rage_VERSION}-${BUILD_VERSION}~gaofn_${build_arch}"
     echo "  Building $FULL_VERSION"
 
     docker build . -t "rage-$build_arch" \

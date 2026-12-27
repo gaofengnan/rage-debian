@@ -49,7 +49,7 @@ jobs:
   # Install and run every package on the oldest and newest suites before
   # anything is released, arm64 and armhf under emulation. Where the archive
   # ships an older rage, install that first so the test proves ours upgrades
-  # it in place (forky/sid's own build of the same release sorts above ~griffo).
+  # it in place (forky/sid's own build of the same release sorts above ~gaofn).
   smoke:
     name: Smoke test (${{ matrix.arch }}, ${{ matrix.image }})
     needs: build-rage

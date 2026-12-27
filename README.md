@@ -1,11 +1,13 @@
-![GitHub Release](https://img.shields.io/github/v/release/dariogriffo/rage-debian)
-![GitHub Release Date](https://img.shields.io/github/release-date/dariogriffo/rage-debian)
+![GitHub Release](https://img.shields.io/github/v/release/gaofengnan/rage-debian)
+![GitHub Release Date](https://img.shields.io/github/release-date/gaofengnan/rage-debian)
 
 # rage for Debian and Ubuntu
 
+> Fork of [dariogriffo/rage-debian](https://github.com/dariogriffo/rage-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 This repository contains build scripts that produce **unofficial** Debian and
 Ubuntu packages (`.deb`) of the latest [rage](https://github.com/str4d/rage)
-release, hosted at [deb.griffo.io](https://deb.griffo.io).
+release, hosted at [deb.gaofn.xyz](https://deb.gaofn.xyz).
 
 rage is a simple, modern and secure file encryption tool, a Rust
 implementation of the [age](https://age-encryption.org) format: small
@@ -63,8 +65,9 @@ recipients by 0.13.0.
 
 ```sh
 sudo install -d -m 0755 /etc/apt/keyrings
-curl -fsSL https://deb.griffo.io/EA0F721D231FDD3A0A17B9AC7808B4DD62C41256.asc | sudo gpg --dearmor --yes -o /etc/apt/keyrings/deb.griffo.io.gpg
-echo "deb [signed-by=/etc/apt/keyrings/deb.griffo.io.gpg] https://deb.griffo.io/apt $(lsb_release -sc 2>/dev/null) main" | sudo tee /etc/apt/sources.list.d/deb.griffo.io.list
+sudo curl -fsSL https://deb.gaofn.xyz/deb.gaofn.xyz.gpg -o /etc/apt/keyrings/deb.gaofn.xyz.gpg
+sudo curl -fsSL https://deb.gaofn.xyz/deb.gaofn.xyz.sources -o /etc/apt/sources.list.d/deb.gaofn.xyz.sources
+# Debian 12 (bookworm): fetch deb.gaofn.xyz-bookworm.sources instead
 sudo apt update
 sudo apt install rage
 ```
@@ -72,7 +75,7 @@ sudo apt install rage
 ### Manual installation
 
 1. Download the `.deb` for your architecture from the
-   [Releases](https://github.com/dariogriffo/rage-debian/releases) page.
+   [Releases](https://github.com/gaofengnan/rage-debian/releases) page.
 2. Install it:
 
 ```sh

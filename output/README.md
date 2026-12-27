@@ -1,5 +1,7 @@
 # rage
 
+> Fork of [dariogriffo/rage-debian](https://github.com/dariogriffo/rage-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 **Simple, modern and secure file encryption: the Rust implementation of age.**
 
 ```sh
